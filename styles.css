@@ -1,0 +1,30 @@
+/* styles.css - simple responsive portfolio */
+:root{--maxw:1000px;--accent:#0b6efd;--muted:#666}
+*{box-sizing:border-box}
+body{font-family:Inter,system-ui,Segoe UI,Arial;line-height:1.5;margin:0;background:#f6f8fb;color:#111}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:2rem}
+.site-header{background:#fff;border-bottom:1px solid #e6e9ee;padding:1rem 0}
+.site-header .name{margin:0;font-size:1.25rem}
+.tagline{margin:0;color:var(--muted)}
+
+/* nav */
+.nav{margin-top:.5rem}
+.nav a{margin-right:1rem;text-decoration:none;color:var(--accent);font-weight:600}
+
+/* cards */
+.card{background:#fff;padding:1.25rem;border-radius:10px;margin:1rem 0;box-shadow:0 6px 18px rgba(16,24,40,0.06)}
+.about-grid{display:flex;gap:1rem;align-items:center}
+.avatar img{width:160px;height:160px;border-radius:12px;object-fit:cover}
+.projects-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin-top:.5rem}
+.proj{padding:.75rem;border-radius:8px;background:linear-gradient(180deg, rgba(11,110,253,0.03), #fff)}
+
+.meta{font-size:.85rem;color:var(--muted)}
+
+/* forms & buttons */
+label{display:block;margin:0.5rem 0}
+input,textarea{width:100%;padding:.5rem;border:1px solid #dfe6ef;border-radius:6px}
+.button{display:inline-block;padding:.5rem .9rem;border-radius:8px;background:var(--accent);color:#fff;text-decoration:none;border:none;cursor:pointer}
+
+/* footer */
+.site-footer{padding:1rem 0;color:var(--muted);font-size:.95rem;text-align:center;margin-top:2rem}
+@media (max-width:700px){.about-grid{flex-direction:column}.avatar img{width:120px;height:120px}}
